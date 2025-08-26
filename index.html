@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Marketing Experts | Boost Your Online Store Sales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+    primary: '#1a365d',
+    darkBlue: '#0C2D48',
+    orange: '#ed8936',
+    brightOrange: '#F54900',
+    lightGray: '#F9FAFB',
+    mediumGray: '#4A5568',
+    white: '#FFFFFF',   // added white
+},
+
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Roboto', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'lg': '8px',
+                        'xl': '12px',
+                        '2xl': '16px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-content.active {
+            max-height: 500px;
+        }
+
+        html {
+  scroll-behavior: smooth;
+}
+    </style>
+</head>
+<body class="font-body text-gray-800 bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <img src="/Images/Logo For White-Photoroom.png" alt="Logo" class="w-32 h-auto" />
+
+            
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#" class="font-medium hover:text-primary transition-colors">Home</a>
+                <a href="#services" class="font-medium hover:text-primary transition-colors">Services</a>
+                <a href="#about" class="font-medium hover:text-primary transition-colors">About</a>
+                <a href="#strategy-form" class="bg-brightOrange text-white font-bold px-5 py-2 rounded-lg hover:bg-brightOrange transition-colors">Get Strategy Call</a>
+            </nav>
+            <button class="md:hidden text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-darkBlue from-gray-50 to-gray-100 pt-40 pb-20 px-4">
+        <div class="container mx-auto flex flex-col lg:flex-row items-center gap-10">
+            <div class="lg:w-1/2">
+                <h1 class="font-heading font-bold text-4xl md:text-5xl text-white leading-tight mb-6">Turn Your Struggling Online Store Into a Sales Machine With Proven Ecommerce Marketing</h1>
+                <p class="text-xl text-white
+                mb-8">Stop wasting money on ads that don't convert. We help ecommerce business owners get consistent sales with targeted ads, automated email campaigns, and high-converting Shopify/WooCommerce stores.</p>
+                <div class="flex text-white flex-wrap gap-6 mb-8">
+                    <div class="flex items-center gap-2 font-medium">
+                        <span class="text-white font-bold">✔</span> Proven strategies
+                    </div>
+                    <div class="flex text-white items-center gap-2 font-medium">
+                        <span class="text-white font-bold">✔</span> Done-for-you setup
+                    </div>
+                </div>
+                <a href="#strategy-form"> <button  class="bg-brightOrange text-white font-bold text-lg px-8 py-4 rounded-xl hover:bg-brightOrange transition-colors">Get Your Free Ecommerce Growth Strategy Call</button> </a> 
+            </div>
+            <div class="lg:w-1/2 mt-10 lg:mt-0">
+                <div id="strategy-form" class="bg-white rounded-2xl shadow-lg p-8 max-w-md mx-auto">
+                    <h3 class="text-2xl font-heading font-bold text-primary text-center mb-6">Book Free Call</h3>
+                    <form  class="grid grid-cols-1 md:grid-cols-2 gap-5">
+  <div>
+    <label class="block font-medium mb-2">Name</label>
+    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange">
+  </div>
+  <div>
+    <label class="block font-medium mb-2">Email</label>
+    <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange">
+  </div>
+  <div>
+    <label class="block font-medium mb-2">Phone</label>
+    <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange">
+  </div>
+  <div>
+    <label class="block font-medium mb-2">Country</label>
+    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange">
+  </div>
+  <div>
+    <label class="block font-medium mb-2">What service you need?</label>
+    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange">
+  </div>
+  <div class="md:col-span-2">
+    <label class="block font-medium mb-2">Describe your business</label>
+    <textarea class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange" rows="3"></textarea>
+  </div>
+  <div class="md:col-span-2">
+    <button type="submit" class="w-full text-white font-bold py-4 rounded-lg bg-brightOrange transition-colors hover:bg-orange">
+      Get Your Free Strategy Call
+    </button>
+  </div>
+</form>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-white">
+  <div class="container mx-auto max-w-7xl text-center">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-8 text-center relative inline-block">
+  <span class="relative z-10">Running Ads Without Sales? You're Not Alone.</span>
+  <span class="absolute left-1/2 transform -translate-x-1/2 bottom-1 w-3/4 h-3 bg-orange opacity-40 rounded-xl -z-1"></span>
+</h2>
+
+
+    <p class="text-xl text-mediumGray mb-12 text-center max-w-3xl mx-auto">
+      If you're like most ecommerce owners, you've probably:
+    </p>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Left - Pain Points List -->
+      <div>
+        <ul class="space-y-6 text-lg">
+          <li class="flex items-start gap-4">
+            <span class="text-red-500 text-2xl">❌</span>
+            <span>Spent money on Facebook or Google Ads with little or no return.</span>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="text-red-500 text-2xl">❌</span>
+            <span>Built a store but can't get consistent traffic or buyers.</span>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="text-red-500 text-2xl">❌</span>
+            <span>Tried email marketing but struggled with low open rates and zero conversions.</span>
+          </li>
+          <li class="flex items-start gap-4">
+            <span class="text-red-500 text-2xl">❌</span>
+            <span>Felt overwhelmed juggling ads, store optimization, and customer retention.</span>
+          </li>
+        </ul>
+        <p class="font-medium mt-8 text-lg text-primary">
+          The result? Sales flatline, frustration builds, and scaling feels impossible.
+        </p>
+      </div>
+
+      <!-- Right - Visuals Side -->
+      <div class="grid grid-cols-2 gap-8">
+        <div class="bg-gray-100 rounded-2xl flex items-center justify-center p-6 shadow-lg h-64">
+          <!-- Shopping cart SVG / Image -->
+          <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="Empty shopping cart" class="max-h-full max-w-full" />
+        </div>
+        <div class="bg-gray-100 rounded-2xl flex items-center justify-center p-6 shadow-lg h-64">
+          <!-- Declining graph SVG / Image -->
+          <img src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png" alt="Declining sales graph" class="max-h-full max-w-full" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <section class="py-20 px-4 bg-lightGray">
+  <div class="container mx-auto max-w-6xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-8 text-center">
+      Imagine Your Store Working as Hard as You Do
+    </h2>
+    <p class="text-xl text-mediumGray mb-16 text-center max-w-3xl mx-auto">
+      With the right marketing system, your store can:
+    </p>
+
+    <div class="grid gap-10 md:grid-cols-2">
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg flex flex-col hover:shadow-xl transition-shadow">
+        <div class="text-green-600 mb-5 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A2 2 0 0121 9.618v6.764a2 2 0 01-1.447 1.894L15 16M3 9l6 6M3 15l6-6" />
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-2xl text-primary mb-4 text-center">
+          Drive targeted traffic that's actually ready to buy
+        </h3>
+        <p class="text-mediumGray leading-relaxed text-center">
+          We focus on attracting visitors who are actively searching for products like yours.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg flex flex-col hover:shadow-xl transition-shadow">
+        <div class="text-green-600 mb-5 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h8M8 12h4m-4 5h6" />
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-2xl text-primary mb-4 text-center">
+          Convert visitors with persuasive ads & optimized pages
+        </h3>
+        <p class="text-mediumGray leading-relaxed text-center">
+          Our landing pages are designed specifically to turn clicks into customers.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg flex flex-col hover:shadow-xl transition-shadow">
+        <div class="text-green-600 mb-5 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7l-4 4m0 0l-4-4m4 4v6" />
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-2xl text-primary mb-4 text-center">
+          Increase repeat purchases through automated emails
+        </h3>
+        <p class="text-mediumGray leading-relaxed text-center">
+          Set up revenue-boosting email campaigns that work while you sleep.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 shadow-lg flex flex-col hover:shadow-xl transition-shadow">
+        <div class="text-green-600 mb-5 flex justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-4h6v4m2 2H7a2 2 0 01-2-2V9a2 2 0 012-2h4l2-2h4a2 2 0 012 2v4" />
+          </svg>
+        </div>
+        <h3 class="font-heading font-bold text-2xl text-primary mb-4 text-center">
+          Scale profitably with ROI-focused strategies
+        </h3>
+        <p class="text-mediumGray leading-relaxed text-center">
+          We maximize your return on ad spend, not just vanity metrics like clicks.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+
+<section id="about" class="py-20 px-4 bg-lightGray">
+  <div class="container mx-auto max-w-5xl flex flex-col md:flex-row items-center gap-12">
+    
+    <!-- Text Content -->
+    <div class="md:w-1/2">
+      <h2 class="font-heading font-bold text-4xl text-primary mb-6">
+        About Me
+      </h2>
+      <p class="text-lg text-mediumGray mb-4 leading-relaxed">
+        Hi, I'm Himanshu — a passionate digital marketing freelancer focused exclusively on helping ecommerce businesses grow online.
+      </p>
+      <p class="text-lg text-mediumGray mb-4 leading-relaxed">
+        I’ve worked with 50+ ecommerce stores, tackling challenges from attracting quality traffic to boosting conversions and repeat sales.
+      </p>
+      <p class="text-lg text-mediumGray mb-4 leading-relaxed">
+        My approach is simple: clear, customized marketing strategies that deliver real sales, not vanity metrics. Your success is my priority.
+      </p>
+      <p class="text-lg text-mediumGray leading-relaxed">
+        Services I offer include paid advertising, ecommerce optimization, social media marketing, and detailed analytics.
+      </p>
+      <p class="text-lg text-primary font-semibold mt-6">
+        Let’s partner to take your online store to the next level!
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="md:w-1/2">
+  <img src="Images/HimanshuImage.webp" alt="Himanshu" class="rounded-2xl shadow-lg w-4/5 max-w-sm mx-auto object-cover" />
+</div>
+
+  </div>
+</section>
+
+    
+    <section id="services" class="py-20 bg-lightGray">
+  <div class="container mx-auto px-4 max-w-7xl">
+    <h2 class="text-4xl md:text-5xl font-heading font-extrabold text-primary text-center mb-12 relative inline-block">
+      <span class="relative z-10">Ecommerce Growth Packages</span>
+      <span class="absolute left-0 bottom-1 w-full h-3 bg-orange opacity-40 rounded-xl -z-1"></span>
+    </h2>
+
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Shopify E-Commerce Store -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col hover:shadow-2xl transition-shadow">
+        <h3 class="font-bold text-lg text-primary mb-3 uppercase tracking-wide">
+          SHOPIFY E-COMMERCE STORE
+        </h3>
+        <div class="text-3xl font-extrabold mb-4 text-darkBlue">
+          ₹14,999 <span class="text-base font-normal text-mediumGray">/ Project</span>
+        </div>
+        <a href="#strategy-form" class="bg-orange text-white font-bold py-3 rounded-lg mb-6 hover:bg-brightOrange transition-colors text-center">
+          Order Now
+        </a>
+        <ul class="mb-6 space-y-3 text-mediumGray text-sm leading-relaxed">
+          <li>✔ Professional Shopify store design with a mobile-responsive theme</li>
+          <li>✔ Up to 10 products uploaded with SEO-optimized descriptions</li>
+          <li>✔ Payment gateway integration (Razorpay/PayU) and shipping setup</li>
+          <li>✔ Essential apps installation and social media integration</li>
+          <li>✔ 7-10 days delivery with post-launch support</li>
+          <li>✔ FREE bonus: SSL setup, analytics integration &amp; 30-day email support</li>
+        </ul>
+        <div class="text-xs text-mediumGray mt-auto font-semibold">
+          One-time Payment: ₹14,999 • No Hidden Charges
+        </div>
+      </div>
+
+      <!-- Facebook Ads Service -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col hover:shadow-2xl transition-shadow">
+        <h3 class="font-bold text-lg text-primary mb-3 uppercase tracking-wide">
+          Complete Facebook Ads Service
+        </h3>
+        <div class="text-3xl font-extrabold mb-4 text-darkBlue">
+          ₹15,999 <span class="text-base font-normal text-mediumGray">/ Month</span>
+        </div>
+        <a href="#strategy-form" class="bg-orange text-white font-bold py-3 rounded-lg mb-6 hover:bg-brightOrange transition-colors text-center">
+          Order Now
+        </a>
+        <ul class="mb-6 space-y-3 text-mediumGray text-sm leading-relaxed">
+          <li>✔ Professional ad campaigns setup and daily optimization for maximum ROI</li>
+          <li>✔ Target audience research, compelling ad creatives, and copy creation</li>
+          <li>✔ Multi-platform advertising (Facebook, Instagram) with A/B testing strategies</li>
+          <li>✔ Weekly performance reports with detailed analytics and insights</li>
+          <li>✔ Dedicated account manager with WhatsApp support and monthly strategy calls</li>
+          <li>✔ Campaign monitoring, budget optimization, and conversion tracking setup</li>
+        </ul>
+        <div class="text-xs text-mediumGray mt-auto font-semibold">
+          Monthly Investment: ₹15,999 • Ad Spend Separate
+        </div>
+      </div>
+
+      <!-- Google Ads Service -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col hover:shadow-2xl transition-shadow">
+        <h3 class="font-bold text-lg text-primary mb-3 uppercase tracking-wide">
+          Complete Google Ads Service
+        </h3>
+        <div class="text-3xl font-extrabold mb-4 text-darkBlue">
+          ₹15,999 <span class="text-base font-normal text-mediumGray">/ Month</span>
+        </div>
+        <a href="#strategy-form" class="bg-orange text-white font-bold py-3 rounded-lg mb-6 hover:bg-brightOrange transition-colors text-center">
+          Order Now
+        </a>
+        <ul class="mb-6 space-y-3 text-mediumGray text-sm leading-relaxed">
+          <li>✔ Professional Google Ads campaigns set up with keyword research and daily optimization</li>
+          <li>✔ Search, Display, and Shopping ads creation with compelling ad copy</li>
+          <li>✔ Weekly performance reports with detailed ROI analysis and insights</li>
+          <li>✔ Conversion tracking and Google Analytics integration</li>
+          <li>✔ Dedicated account manager with WhatsApp support and monthly strategy calls</li>
+          <li>✔ Bid management, quality score improvement, and negative keyword optimization</li>
+        </ul>
+        <div class="text-xs text-mediumGray mt-auto font-semibold">
+          Monthly Investment: ₹15,999 • Ad Spend Separate
+        </div>
+      </div>
+
+      <!-- Email Marketing Service -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col hover:shadow-2xl transition-shadow">
+        <h3 class="font-bold text-lg text-primary mb-3 uppercase tracking-wide">
+          Complete Email Marketing Service
+        </h3>
+        <div class="text-3xl font-extrabold mb-4 text-darkBlue">
+          ₹14,999 <span class="text-base font-normal text-mediumGray">/ Month</span>
+        </div>
+        <a href="#strategy-form" class="bg-orange text-white font-bold py-3 rounded-lg mb-6 hover:bg-brightOrange transition-colors text-center">
+          Order Now
+        </a>
+        <ul class="mb-6 space-y-3 text-mediumGray text-sm leading-relaxed">
+          <li>✔ Professional email campaigns setup with automated sequences and newsletter management</li>
+          <li>✔ Email list building strategies, lead magnets creation and opt-in forms setup</li>
+          <li>✔ Personalized email templates design with compelling subject lines and content</li>
+          <li>✔ Weekly campaign reports with open rates, click rates and conversion analytics</li>
+          <li>✔ Dedicated support with WhatsApp assistance and monthly performance review calls</li>
+          <li>✔ A/B testing, segmentation strategies and abandoned cart recovery campaigns</li>
+        </ul>
+        <div class="text-xs text-mediumGray mt-auto font-semibold">
+          Monthly Investment: ₹14,999 • Platform Costs Separate
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Differentiators Section -->
+    <section class="py-20 px-4 bg-white">
+  <div class="container mx-auto max-w-6xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-12 text-center relative inline-block">
+      <span class="relative z-10">Why Work With Us Instead of "Generic Marketers"?</span>
+      <span class="absolute left-1/2 transform -translate-x-1/2 bottom-1 w-3/4 h-3 bg-orange opacity-30 rounded-xl -z-1"></span>
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+      
+      <!-- Icon: Target -->
+      <div class="flex items-start gap-5 p-6 border border-gray-200 rounded-xl shadow hover:shadow-lg transition-shadow">
+        <div class="flex-shrink-0 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="12" r="2" fill="currentColor" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l2 2" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-heading font-bold text-lg text-primary mb-2">Ecommerce Focus Only</h3>
+          <p class="text-mediumGray">We specialize in products, not local plumbing or random industries.</p>
+        </div>
+      </div>
+
+      <!-- Icon: Chart -->
+      <div class="flex items-start gap-5 p-6 border border-gray-200 rounded-xl shadow hover:shadow-lg transition-shadow">
+        <div class="flex-shrink-0 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path d="M3 3v18h18" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M8 14l3-3 4 4 5-5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-heading font-bold text-lg text-primary mb-2">Full Funnel Approach</h3>
+          <p class="text-mediumGray">From ad clicks to checkout, we optimize every step that leads to sales.</p>
+        </div>
+      </div>
+
+      <!-- Icon: Tools -->
+      <div class="flex items-start gap-5 p-6 border border-gray-200 rounded-xl shadow hover:shadow-lg transition-shadow">
+        <div class="flex-shrink-0 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path d="M15 12l7-7-4-4-7 7-6-1-1 6 6 1z" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M15 12l-3 3m1-6l3 3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-heading font-bold text-lg text-primary mb-2">Done-For-You Store Setup</h3>
+          <p class="text-mediumGray">Need Shopify or WooCommerce built right? We handle setup, design, and conversion elements.</p>
+        </div>
+      </div>
+
+      <!-- Icon: Performance -->
+      <div class="flex items-start gap-5 p-6 border border-gray-200 rounded-xl shadow hover:shadow-lg transition-shadow">
+        <div class="flex-shrink-0 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path d="M11 3a1 1 0 00-1 1v6h6a1 1 0 100-2h-4V4a1 1 0 00-1-1z" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M5 12l-3 3 3 3" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 12l-3 3 3 3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-heading font-bold text-lg text-primary mb-2">Performance-Driven</h3>
+          <p class="text-mediumGray">Our campaigns are measured on sales, not just vanity metrics like clicks or impressions.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Objections Section -->
+    <section class="py-20 px-4 bg-lightGray">
+  <div class="container mx-auto max-w-3xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-12 text-center">
+      Let's Tackle Your Concerns
+    </h2>
+
+    <div class="space-y-4">
+
+      <!-- Item 1 -->
+      <div class="bg-white rounded-xl border border-gray-200 shadow">
+        <input type="checkbox" id="accordion1" class="peer hidden" />
+        <label for="accordion1" class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg select-none">
+          <span>"I've already tried ads, they don't work."</span>
+          <span class="text-orange text-xl transition-transform duration-300 peer-checked:rotate-45">+</span>
+        </label>
+        <div class="max-h-0 overflow-hidden peer-checked:max-h-40 transition-[max-height] duration-500 ease-in-out px-6 pb-6 text-mediumGray">
+          Ads don't fail—strategy does. We create campaigns with precision targeting, compelling creative, and data-driven optimization to ensure ROI.
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="bg-white rounded-xl border border-gray-200 shadow">
+        <input type="checkbox" id="accordion2" class="peer hidden" />
+        <label for="accordion2" class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg select-none">
+          <span>"I'm just starting out, is this for me?"</span>
+          <span class="text-orange text-xl transition-transform duration-300 peer-checked:rotate-45">+</span>
+        </label>
+        <div class="max-h-0 overflow-hidden peer-checked:max-h-40 transition-[max-height] duration-500 ease-in-out px-6 pb-6 text-mediumGray">
+          Yes. Whether you have no sales yet or a store that needs scaling, we build a plan tailored to your stage.
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="bg-white rounded-xl border border-gray-200 shadow">
+        <input type="checkbox" id="accordion3" class="peer hidden" />
+        <label for="accordion3" class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg select-none">
+          <span>"What if I don't see results?"</span>
+          <span class="text-orange text-xl transition-transform duration-300 peer-checked:rotate-45">+</span>
+        </label>
+        <div class="max-h-0 overflow-hidden peer-checked:max-h-40 transition-[max-height] duration-500 ease-in-out px-6 pb-6 text-mediumGray">
+          We focus on trackable returns. Every campaign comes with transparent reporting so you know where every dollar goes and what it brings back.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <section class="py-20 px-4 bg-white">
+  <div class="container mx-auto max-w-5xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-6 text-center relative inline-block">
+      <span class="relative z-10">Trusted By Ambitious Ecommerce Brands</span>
+      <span class="absolute left-1/2 transform -translate-x-1/2 bottom-0 w-24 h-1 bg-orange opacity-40 rounded"></span>
+    </h2>
+    <p class="text-xl text-mediumGray mb-12 text-center max-w-3xl mx-auto">
+      While we can't share client names publicly yet, here's what sets our results apart:
+    </p>
+
+    <div class="grid gap-8 md:grid-cols-3">
+      
+      <!-- ROAS Improvement -->
+      <div class="bg-lightGray rounded-2xl p-10 text-center shadow hover:shadow-lg transition-shadow">
+        <div class="mx-auto mb-5 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linejoin="round" stroke-linecap="round" d="M11 17l-5-5m0 0l5-5m-5 5h12" />
+          </svg>
+        </div>
+        <div class="font-heading font-extrabold text-4xl text-primary mb-3">3x</div>
+        <p class="text-mediumGray max-w-xs mx-auto">
+          Average ROAS improvements in the first 90 days
+        </p>
+      </div>
+
+      <!-- First Sales -->
+      <div class="bg-lightGray rounded-2xl p-10 text-center shadow hover:shadow-lg transition-shadow">
+        <div class="mx-auto mb-5 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linejoin="round" stroke-linecap="round" d="M3 3h18v4H3V3zM5 7l2 14h10l2-14H5z" />
+          </svg>
+        </div>
+        <div class="font-heading font-extrabold text-4xl text-primary mb-3">2 weeks</div>
+        <p class="text-mediumGray max-w-xs mx-auto">
+          To achieve first sales for new store launches
+        </p>
+      </div>
+
+      <!-- Email Revenue -->
+      <div class="bg-lightGray rounded-2xl p-10 text-center shadow hover:shadow-lg transition-shadow">
+        <div class="mx-auto mb-5 text-orange">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linejoin="round" stroke-linecap="round" d="M16 12h6m-6 0l4-4m0 0l-4 4m6 0v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4m18-4V6a2 2 0 00-2-2H6a2 2 0 00-2 2v4" />
+          </svg>
+        </div>
+        <div class="font-heading font-extrabold text-4xl text-primary mb-3">20-40%</div>
+        <p class="text-mediumGray max-w-xs mx-auto">
+          Email revenue increase through automation
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-20 px-4 bg-lightGray">
+  <div class="container mx-auto max-w-5xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-12 text-center">
+      What Our Clients Say
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+    
+
+  <!-- Testimonial 1 -->
+  <div class="bg-white rounded-2xl p-8 shadow-lg flex gap-6 items-start">
+    <div class="flex-shrink-0 bg-orange rounded-full w-16 h-16 flex items-center justify-center text-white text-3xl font-bold">
+      &#10077; <!-- Opening quote icon -->
+    </div>
+    <div>
+      <p class="text-mediumGray mb-4 italic leading-relaxed">
+        "Working with Himanshu was a game changer for our online store. Our sales tripled within just three months thanks to his targeted marketing strategies and expert guidance."
+      </p>
+      <h4 class="font-bold text-primary">Anjali Mehta</h4>
+    </div>
+  </div>
+
+  <!-- Testimonial 2 -->
+  <div class="bg-white rounded-2xl p-8 shadow-lg flex gap-6 items-start">
+    <div class="flex-shrink-0 bg-orange rounded-full w-16 h-16 flex items-center justify-center text-white text-3xl font-bold">
+      &#10077; <!-- Opening quote icon -->
+    </div>
+    <div>
+      <p class="text-mediumGray mb-4 italic leading-relaxed">
+        "Himanshu’s approach is clear, professional, and effective. His marketing campaigns boosted our revenue significantly and the communication was always transparent."
+      </p>
+      <h4 class="font-bold text-primary">Sameer Kapoor</h4>
+     
+    </div>
+  </div>
+
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+<section class="py-20 px-4 bg-lightGray">
+  <div class="container mx-auto max-w-5xl">
+    <h2 class="font-heading font-bold text-3xl md:text-4xl text-primary mb-8 text-center">
+      Watch Our Latest Video
+    </h2>
+    <div class=" flex justify-center">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/5nYPF3H99l0?si=yOEXDsYO3pq__RZO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Final CTA Section -->
+    <section class="py-24 px-6 bg-darkBlue text-white">
+  <div class="container mx-auto max-w-4xl text-center">
+    <h2 class="font-heading font-extrabold text-4xl md:text-5xl mb-8 leading-tight">
+      Ready to Finally Get Sales Consistently?
+    </h2>
+    <p class="text-lg md:text-xl mb-12 text-lightGray max-w-3xl mx-auto leading-relaxed">
+      Don't let another month go by without results. Whether you need better ads, a sales-focused store, or email campaigns that convert—let's build your sales system.
+    </p>
+    <a href="#strategy-form" class="bg-brightOrange text-white font-bold text-lg px-10 py-5 rounded-3xl shadow-lg hover:bg-orange transition duration-300 inline-block text-center">
+  Get Your Free Ecommerce Growth Strategy Call
+</a>
+
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-darkBlue text-white py-16 px-4">
+        
+        <div class="container mx-auto mt-12 pt-6 border-t border-gray-700 text-center text-gray-400">
+            <p>© Himanshu 2025. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const isActive = content.classList.contains('active');
+            
+            // Close all accordion items
+            document.querySelectorAll('.accordion-content').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            document.querySelectorAll('.accordion-button span').forEach(span => {
+                span.textContent = '+';
+            });
+            
+            // Open clicked item if it wasn't already active
+            if (!isActive) {
+                content.classList.add('active');
+                button.querySelector('span').textContent = '-';
+            }
+        }
+    </script>
+</body>
+</html>
